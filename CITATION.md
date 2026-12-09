@@ -2,12 +2,12 @@
 
 If you use this release or the audit results, please cite:
 
-> Prabhu Rangaraju. "A Third of the Ground Truth Is Wrong: A 127-Instance
+> pchi1606. "A Third of the Ground Truth Is Wrong: A 127-Instance
 > Audit of Optimization-Modeling Benchmarks." 2026.
 
 ```bibtex
 @misc{rangaraju2026groundtruth,
-  author = {Prabhu Rangaraju},
+  author = {pchi1606},
   title = {A Third of the Ground Truth Is Wrong: A 127-Instance Audit of
            Optimization-Modeling Benchmarks},
   year = {2026},
@@ -35,4 +35,4 @@ exact upstream commit or access point it was drawn from.
 
 ## License
 
-MIT License, Copyright (c) 2026 Prabhu Rangaraju. See `LICENSE`.
+MIT License, Copyright (c) 2026 pchi1606. See `LICENSE`.

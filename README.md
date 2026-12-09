@@ -1,6 +1,6 @@
 # G11: A Third of the Ground Truth Is Wrong — Reproduction Package
 
-Author: Prabhu Rangaraju. License: MIT (see `LICENSE`).
+Author: pchi1606. License: MIT (see `LICENSE`).
 
 This package lets any reader re-verify the headline numbers of the
 benchmark-audit paper "A Third of the Ground Truth Is Wrong: A 127-Instance

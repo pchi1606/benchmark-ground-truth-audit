@@ -5,7 +5,6 @@ Checks the paper's headline numbers against the shipped cleaned release
 (cleaned_release_v1.0.0.jsonl). Exits 0 with PASS lines, or 1 on the
 first mismatch.
 
-Author: Prabhu Rangaraju
 License: MIT (see LICENSE)
 """
 import json
